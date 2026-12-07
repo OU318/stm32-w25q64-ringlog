@@ -1,0 +1,32 @@
+# Keil
+*.uvguix.*
+*.uvoptx
+*.scvd
+*.bak
+*.dep
+EventRecorderStub.scvd
+Objects/
+Listings/
+
+# GCC
+build/
+*.o
+*.d
+*.elf
+*.hex
+*.bin
+*.map
+
+# CubeMX
+*.ioc.bak*
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Proteus
+Project Backups/
+*.pdsprj.*.workspace
